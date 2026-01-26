@@ -81,7 +81,7 @@ export default function UserManagement() {
   );
 
   return (
-    <div className="flex h-[calc(100vh-6.5rem)] overflow-hidden">
+    <div className="flex flex-col md:flex-row h-[calc(100vh-6.5rem)] overflow-hidden">
       <div className="flex-1 flex flex-col">
         <div className="mb-4 max-w-3xl flex-shrink-0">
           <h2 className="text-3xl font-semibold md:text-xl sm:text-md flex items-center gap-2 mb-4">

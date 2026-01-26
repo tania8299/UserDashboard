@@ -2,9 +2,11 @@ import { MagnifyingGlassIcon } from "@heroicons/react/24/outline";
 import User from "../assets/Images/UserIcon.svg";
 export default function Topbar() {
     return (
-        <header className="bg-white shadow rounded-2xl mt-4 mb-2 ml-4 mr-4 flex items-center justify-between px-4 py-2">
+        <header className="bg-white shadow rounded-2xl mt-2 mb-2 mx-2 sm:mx-4 flex items-center justify-between px-3 sm:px-4 py-2">
 
-            <div className="flex items-center w-full max-w-md bg-white border border-gray-200 rounded-xl px-3 py-2 shadow-sm">
+
+            <div className="flex items-center w-full max-w-xs sm:max-w-md bg-white border border-gray-200 rounded-xl px-3 py-2 shadow-sm">
+
                 <input
                     type="text"
                     placeholder="Search..."

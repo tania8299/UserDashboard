@@ -44,7 +44,7 @@ export default function ChartsSection() {
                     className={`px-3 py-2 text-sm cursor-pointer hover:bg-gray-100 ${
                       chartPeriod === option
                         ? "bg-yellow-50 text-yellow-600 font-medium"
-                        : ""
+                        : "bg-white text-gray-800 hover:bg-gray-100"
                     }`}
                   >
                     {option}
@@ -119,7 +119,7 @@ export default function ChartsSection() {
                     className={`px-3 py-2 text-sm cursor-pointer hover:bg-gray-100 ${
                       roomPeriod === option
                         ? "bg-yellow-50 text-yellow-600 font-medium"
-                        : ""
+                        : "bg-white text-gray-800 hover:bg-gray-100"
                     }`}
                   >
                     {option}

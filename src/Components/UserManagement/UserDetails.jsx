@@ -40,7 +40,7 @@ export default function UserDetails({ user, onUserUpdated }) {
     readonly: false, placeholder: "Add Note", height: 200, toolbarSticky: false,
     toolbarAdaptive: false, showCharsCounter: false, showWordsCounter: false,
     showXPathInStatusbar: false, buttons: ["fontsize", "bold", "italic", "underline",
-    "strikethrough", "eraser", "ul", "ol", "outdent", "indent", "link", "image", "table", "align"],
+      "strikethrough", "eraser", "ul", "ol", "outdent", "indent", "link", "image", "table", "align"],
     style: { borderRadius: "0.75rem" }
   };
 
@@ -118,17 +118,27 @@ export default function UserDetails({ user, onUserUpdated }) {
 
         {!isEditing ? (
           <div className="space-y-2 text-gray-800 text-sm">
-            <div className="grid grid-cols-2 gap-4">
-              <div><p className="text-gray-400 text-xs">Email Address</p><p>{user.email}</p></div>
-              <div><p className="text-gray-400 text-xs">Mobile Number</p><p>{user.phone}</p></div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <p className="text-gray-400 text-xs">Email Address</p>
+                <p className="break-all">{user.email}</p>
+              </div>
+              <div>
+                <p className="text-gray-400 text-xs">Mobile Number</p>
+                <p className="break-all">{user.phone}</p>
+              </div>
             </div>
-            <div><p className="text-gray-400 text-xs">Address</p><p>{user.location}</p></div>
+            <div>
+              <p className="text-gray-400 text-xs">Address</p>
+              <p className="break-words">{user.location}</p>
+            </div>
           </div>
+
         ) : (
           <div className="space-y-3">
             <FormField label="Name"><input type="text" name="name" value={formData.name} onChange={handleInputChange} className="w-full focus:outline-noneborder border-gray-200 rounded-lg p-2 text-sm" /></FormField>
             <FormField label="Mobile Number"><input type="text" name="phone" value={formData.phone} onChange={handleInputChange} className="w-full focus:outline-none border border-gray-200 rounded-lg p-2 text-sm" /></FormField>
-            
+
             <FormField label="Profile Image">
               <div className="relative w-24 h-24 mt-1">
                 {formData.avatar ? (
@@ -146,7 +156,7 @@ export default function UserDetails({ user, onUserUpdated }) {
 
             <FormField label="Email Address"><input type="email" name="email" value={formData.email} onChange={handleInputChange} className="w-full focus:outline-none border border-gray-200 rounded-lg p-2 text-sm" /></FormField>
             <FormField label="Address"><input type="text" name="location" value={formData.location} onChange={handleInputChange} className="w-full focus:outline-none border border-gray-200 rounded-lg p-2 text-sm" /></FormField>
-            
+
             <FormField label="Designation">
               <select name="designation" value={formData.designation} onChange={handleInputChange} className="w-full focus:outline-none border border-gray-200 rounded-lg p-2 text-sm">
                 <option value="UI/UX Designer">UI/UX Designer</option>
@@ -227,8 +237,6 @@ export default function UserDetails({ user, onUserUpdated }) {
       </div>
 
       <button className="mt-8 w-full border text-red-600 py-2 rounded-xl font-medium hover:bg-red-50" onClick={handleDelete}>Delete this User Profile</button>
-   <button className="text-md cursor border border-black-200 p-2 text-blue-500 font-normal" > Click Me</button>
-   <DemoButton name={"Tania Chatterjee"} />
-   </div>
+    </div>
   );
 }

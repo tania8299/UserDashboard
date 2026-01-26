@@ -24,15 +24,21 @@ export default function Sidebar({ sidebarOpen, setSidebarOpen }) {
 
   return (
     <aside
-      className={`${
-        sidebarOpen ? "w-64" : "w-20"
-      } sm:${sidebarOpen ? "w-56" : "w-16"} 
-         bg-white shadow-lg rounded-2xl m-1 ml-2 mt-4 flex flex-col transition-all duration-300 relative flex-shrink-0`}
+      className={`
+    fixed lg:static z-50
+    ${sidebarOpen ? "w-64" : "w-20"}
+    sm:${sidebarOpen ? "w-56" : "w-16"}
+    bg-white shadow-lg rounded-2xl
+    m-1 ml-2 mt-4
+    flex flex-col transition-all duration-300
+    ${sidebarOpen ? "translate-x-0" : "-translate-x-full lg:translate-x-0"}
+  `}
     >
       <button
-        onClick={() => setSidebarOpen(!sidebarOpen)}
-        className="absolute -right-3 top-6 bg-yellow-400 cursor-pointer text-white p-1 rounded-full shadow-md"
-      >
+  onClick={() => setSidebarOpen(!sidebarOpen)}
+  className="absolute -right-3 top-6 bg-yellow-400 cursor-pointer text-white p-1 rounded-full shadow-md z-50"
+>
+
         {sidebarOpen ? (
           <ChevronRightIcon className="w-4 h-4" />
         ) : (
