@@ -29,9 +29,11 @@ const Login = () => {
     };
 
     return (
-        <div className="min-h-screen flex bg-gray-50">
+        <div className="min-h-screen flex flex-col md:flex-row bg-gray-50">
+
             
-            <div className="w-1/2 h-[98vh] relative rounded-r-2xl">
+            <div className="hidden md:block md:w-1/2 h-screen relative rounded-r-2xl">
+
                 <img
                     src={bgImage}
                     alt="Background"
@@ -40,7 +42,8 @@ const Login = () => {
             </div>
 
 
-            <div className="w-1/2 flex items-center justify-center p-8">
+            <div className="w-full md:w-1/2 flex items-center justify-center p-4 md:p-8">
+
                 <div className="max-w-lg w-full bg-white shadow-lg rounded-2xl p-8 space-y-8">
                     <div className="text-center mb-6">
                         <h2 className="text-4xl font-bold text-yellow-600 leading-snug">Jai Jinendra!</h2>
